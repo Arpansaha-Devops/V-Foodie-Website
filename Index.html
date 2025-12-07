@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>V-Foodie.in</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <!-- Header Part-->
+    <header>
+      <nav class="navbar">
+        <a href="#" class="logo">V-Foodie.</a>
+        <ul class="navlist mobile">
+          <span class="popup-container">
+            <a href="#" class="cart"
+              ><i class="ri-shopping-cart-2-fill"></i>
+              <span class="cart-count">0</span></a
+            >
+            <button class="btn">
+              Sign In <i class="fa-solid fa-arrow-right-from-bracket"></i>
+            </button>
+          </span>
+          <i id="close1" class="ri-close-line"></i>
+          <li><a class="first" href="#">Home</a></li>
+          <li><a class="first" href="#menu">Menu</a></li>
+          <li><a class="first" href="#">Service</a></li>
+          <li><a class="first" href="#">About Us</a></li>
+          <li><a class="first" href="#">Contact</a></li>
+        </ul>
+        <div class="icons">
+          <a href="#" class="cart"
+            ><i id="cart-logo" class="ri-shopping-cart-2-fill"></i>
+            <span class="cart-count">0</span></a
+          >
+
+          <button class="btn">
+            Sign In <i class="fa-solid fa-arrow-right-from-bracket"></i>
+          </button>
+
+          <a href="#" class="ham-menu"><i class="ri-menu-line"></i></a>
+        </div>
+        <!-- For Mobile -->
+        <!-- <ul class="mobile">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Menu</a></li>
+        <li><a href="#">Service</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Contact</a></li>
+    </ul> -->
+      </nav>
+    </header>
+
+    <!-- Section Part -->
+    <main>
+      <section>
+        <div class="hero-content">
+          <div class="hero-text">
+            <span class="hero-subtitle">Welcome to V-Foodie </span>
+            <h1 class="hero-title">Enjoy Your Delicious Food</h1>
+            <p class="hero-description">
+              Indulge in a symphony of flavors crafted by our master chefs using
+              the finest ingredients. Every dish tells a story of passion,
+              tradition, and innovation.
+            </p>
+            <div class="hero-buttons">
+              <a href="#menu" class="btn btn-primary">Order now</a>
+              <div class="social-links">
+                <a class="second" href="#"><i class="fab fa-facebook"></i></a>
+                <a class="second" href="#"><i class="fab fa-instagram"></i></a>
+                <a class="second" href="#"><i class="ri-twitter-x-line"></i></a>
+                <a class="second" href="#"><i class="fab fa-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+          <div class="hero-image">
+            <div class="image-container">
+              <img
+                src="picture/delivery-boy.png"
+                alt="Fine dining experience"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="subsec">
+        <div class="subsec-heading">
+          <h5 class="text1">Our Services</h5>
+          <h2 class="text2">How Does it work ?</h2>
+        </div>
+
+        <div class="subsec-container">
+          <div class="service-cards">
+            <div class="sub-images">
+              <img src="picture/easy-to-order.png" alt="" />
+            </div>
+            <h3>Easy to order</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro,
+              earum!
+            </p>
+          </div>
+
+          <div class="service-cards">
+            <div class="sub-images">
+              <img src="picture/fast-delivery.png" alt="" />
+            </div>
+            <h3>Quick delivery service</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro,
+              earum!
+            </p>
+          </div>
+
+          <div class="service-cards">
+            <div class="sub-images">
+              <img src="picture/best-quality.png" alt="" />
+            </div>
+            <h3>Best quality food</h3>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro,
+              earum!
+            </p>
+          </div>
+
+          <div class="service-cards">
+            <div class="sub-images">
+              <img
+                src="picture/easy-to-order.png"
+                alt=""
+              />
+            </div>
+            <h3>Exclusive Offers</h3>
+            <p>
+              Save money with daily discounts & meal combos specially designed
+              for you.
+            </p>
+          </div>
+        </div>
+      </section>
+
+
+<section id="menu">
+  <div class="subsec">
+    <div class="subsec-heading">
+      <h5 class="text1">Our Menu</h5>
+      <h2 class="text2">The Most Popular Dishes</h2>
+    </div>
+
+    <!-- Cards will be inserted here by JS -->
+    <div class="dishes"></div>
+  </div>
+
+  <!-- CART PANEL -->
+  <div class="cart-tab">
+    <h3>Your Cart</h3>
+
+    <div class="cart-lists"></div>
+
+    <div class="cart-bottom">
+      <div class="total-container">
+        <h4>Total</h4>
+        <h4 class="cart-total">$0.00</h4>
+      </div>
+
+      <div class="btn-container flex gap">
+        <button class="btn close-btn">Close</button>
+        <button class="btn checkout-btn">Check Out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Overlay behind cart -->
+  <div class="overlay"></div>
+</section>
+
+
+
+<section id="reviews-section">
+  <div class="reviews-container">
+
+    <!-- LEFT SIDE IMAGE + decorative panel + nav buttons -->
+    <div class="reviews-left">
+      <div class="reviews-img-bg"></div>
+
+      <img src="picture/delivery-boy-with-phone.png" alt="Delivery Boy" class="reviews-main-img">
+    </div>
+
+    <!-- RIGHT SIDE SLIDER -->
+    <div class="reviews-right">
+      <h5 class="reviews-subtitle">Our Reviews</h5>
+      <h2 class="reviews-title">What They Say?</h2>
+
+      <div class="swiper reviews-swiper">
+        <div class="swiper-wrapper">
+
+          <!-- 1st Review -->
+          <div class="swiper-slide slide-card">
+            <div class="slide-header">
+              <img src="picture/profile1.jpeg" class="slide-img" alt="">
+              <div>
+                <h4 class="slide-name">Guy Hawkins</h4>
+                <div class="slide-stars">
+                  <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+              </div>
+            </div>
+            <p class="slide-text">
+              Foodie is the best. Besides the many delicious meals, the service is also very good, especially very fast delivery.
+            </p>
+          </div>
+
+          <!-- 2nd Review -->
+          <div class="swiper-slide slide-card">
+            <div class="slide-header">
+              <img src="picture/profile2.jpeg" class="slide-img" alt="">
+              <div>
+                <h4 class="slide-name">Kristin Watson</h4>
+                <div class="slide-stars">
+                  <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+              </div>
+            </div>
+            <p class="slide-text">
+              I am impressed with the taste & quick service. Friendly delivery workers — everything is just amazing.
+            </p>
+          </div>
+
+          <!-- 3rd Review -->
+          <div class="swiper-slide slide-card">
+            <div class="slide-header">
+              <img src="picture/profile3.jpeg" class="slide-img" alt="">
+              <div>
+                <h4 class="slide-name">Jacob Jones</h4>
+                <div class="slide-stars">
+                  <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+              </div>
+            </div>
+            <p class="slide-text">
+              Delicious food, fast delivery and great customer support. Highly recommended!
+            </p>
+          </div>
+
+          <!-- 4th Review -->
+          <div class="swiper-slide slide-card">
+            <div class="slide-header">
+              <img src="picture/profile4.jpg.png" class="slide-img" alt="">
+              <div>
+                <h4 class="slide-name">Eleanor Pena</h4>
+                <div class="slide-stars">
+                  <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+              </div>
+            </div>
+            <p class="slide-text">
+              Amazing experience — delicious food with superb packaging! Fast delivery and friendly customer support.
+            </p>
+          </div>
+
+          <!-- 5th Review -->
+          <div class="swiper-slide slide-card">
+            <div class="slide-header">
+              <img src="picture/profile5.jpg.png" class="slide-img" alt="">
+              <div>
+                <h4 class="slide-name">Arlene McCoy</h4>
+                <div class="slide-stars">
+                  <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+              </div>
+            </div>
+            <p class="slide-text">
+              One of the best food delivery services I have ever used. The taste and freshness are always consistent!
+            </p>
+          </div>
+
+          <!-- 6th Review -->
+          <div class="swiper-slide slide-card">
+            <div class="slide-header">
+              <img src="picture/profile6.jpg.png" class="slide-img" alt="">
+              <div>
+                <h4 class="slide-name">Darlene Robertson</h4>
+                <div class="slide-stars">
+                  <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+              </div>
+            </div>
+            <p class="slide-text">
+              The menu is amazing and delivery timing is perfect every time. Definitely worth recommending!
+            </p>
+          </div>
+
+          <!-- 7th Review -->
+          <div class="swiper-slide slide-card">
+            <div class="slide-header">
+              <img src="picture/profile7.jpg.png" class="slide-img" alt="">
+              <div>
+                <h4 class="slide-name">Marvin McKinney</h4>
+                <div class="slide-stars">
+                  <i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i><i class="ri-star-fill"></i>
+                </div>
+              </div>
+            </div>
+            <p class="slide-text">
+              Great value for money. Portion sizes are generous and taste is fantastic. Fast delivery every single time!
+            </p>
+          </div>
+
+        </div>
+        <div class="swiper-pagination"></div>
+      </div>
+
+      <div class="reviews-nav-btns">
+        <button class="reviews-prev"><i class="ri-arrow-left-wide-line"></i></button>
+        <button class="reviews-next"><i class="ri-arrow-right-wide-line"></i></button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<section class="app-section">
+  <canvas id="particles"></canvas>
+
+  <div class="wrapper">
+    <div class="app-container">
+      <div class="app-image">
+        <img src="picture/mobile-app.png.png" alt="Mobile App Image">
+      </div>
+
+      <div class="app-content">
+        <h5 class="heading-one">Our Application</h5>
+        <h2 class="heading-two">Simple Way To Order Your Food</h2>
+        <p class="description">
+          Experience the fastest and easiest way to order your favorite meals.
+          Seamless, smart, and futuristic.
+        </p>
+
+        <div class="app-buttons">
+          <a href="#" class="btn app-btn playstore">
+            <img src="https://img.icons8.com/color/48/google-play.png" alt="Google Play">
+            Google Play
+          </a>
+          <a href="#" class="btn app-btn appstore">
+            <img src="https://img.icons8.com/ios-filled/50/ffffff/mac-os.png" alt="App Store">
+            App Store
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+ <section class="subsec">
+  <div class="subscribe-wrapper">
+    
+    <!-- LEFT SIDE CONTENT -->
+    <div class="subscribe-text">
+      <h5 class="prev-text">Subscribe Us</h5>
+      <h2 class="after-text">Subscribe To Our Newsletter</h2>
+      <p class="describe">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Nemo, ipsa Lorem ipsum
+        dolor sit amet consectetur adipisicing elit. Voluptatibus, ad.
+      </p>
+
+      <div class="input-content">
+        <input type="email" placeholder="Enter your email address" />
+        <button class="btn">Subscribe</button>
+      </div>
+    </div>
+
+    <div class="subscribe-image">
+      <img src="https://img.freepik.com/free-photo/black-friday-concept-with-copy-space_23-2147699553.jpg" alt="Newsletter">
+    </div>
+
+  </div>
+</section>
+
+<!-- Payment Modal -->
+<div id="paymentModal" class="modal">
+  <div class="modal-content">
+    <span class="close">&times;</span>
+    <h3>Complete Your Payment</h3>
+    <p id="modalTotal">Total: $0.00</p>
+    <form id="paymentForm">
+      <div class="payment-methods">
+        <label><input type="radio" name="method" value="cash" checked> Cash on Delivery</label>
+        <label><input type="radio" name="method" value="card"> Credit/Debit Card</label>
+      </div>
+      <div id="cardDetails" style="display: none;">
+        <input type="text" placeholder="Card Number (1234 5678 9012 3456)" maxlength="19">
+        <input type="text" placeholder="Expiry (MM/YY)" maxlength="5">
+        <input type="text" placeholder="CVV" maxlength="3">
+      </div>
+      <button type="submit" class="btn">Pay Now</button>
+    </form>
+  </div>
+</div>
+
+    </main>
+
+    <!-- Footer Part -->
+  <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box about">
+      <h3>V-Foodie</h3>
+      <p>Delivering happiness to your doorstep — fresh, fast & delicious food anytime.</p>
+      <button class="download-btn"><i class="ri-smartphone-line"></i> Download App</button>
+    </div>
+
+    <div class="footer-box links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#">Track Order</a></li>
+        <li><a href="#">Offers</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-box support">
+      <h4>Support</h4>
+      <ul>
+        <li><a href="#">Help Center</a></li>
+        <li><a href="#">Terms & Conditions</a></li>
+        <li><a href="#">Privacy Policy</a></li>
+        <li><a href="#">FAQs</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-box contact">
+      <h4>Contact</h4>
+      <p><i class="ri-phone-line"></i> +91 98765 43210</p>
+      <p><i class="ri-mail-line"></i> support@vfoodie.in</p>
+      <div class="social-icons">
+        <a href="#"><i class="ri-facebook-fill"></i></a>
+        <a href="#"><i class="ri-instagram-fill"></i></a>
+        <a href="#"><i class="ri-twitter-x-fill"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="bottom-text">
+    © 2025 V-Foodie | All Rights Reserved 🍕
+  </div>
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+  </body>
+</html>

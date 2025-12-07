@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "name": "Double Beef Burger",
+    "price": 23.99,
+    "description": "Juicy double beef patties with melted cheese, fresh lettuce, tomatoes, and our signature sauce.",
+    "image": "picture/burger.png"
+  },
+  {
+    "id": 2,
+    "name": "Veggie Pizza",
+    "price": 15.99,
+    "description": "Crispy thin crust topped with fresh veggies, mozzarella, and tangy tomato sauce.",
+    "image": "picture/pizza.png"
+  },
+  {
+    "id": 3,
+    "name": "Fried Chicken",
+    "price": 16.80,
+    "description": "Crispy golden fried chicken pieces seasoned with herbs and served hot.",
+    "image": "picture/fried-chicken.png"
+  },
+  {
+    "id": 4,
+    "name": "Chicken Roll",
+    "price": 7.40,
+    "description": "Grilled chicken wrapped in soft flatbread with veggies and yogurt sauce.",
+    "image": "picture/chicken-roll.png"
+  },
+  {
+    "id": 5,
+    "name": "Sandwich",
+    "price": 8.50,
+    "description": "Freshly baked bread filled with ham, cheese, and crisp veggies.",
+    "image": "picture/sandwich.png"
+  },
+  {
+    "id": 6,
+    "name": "Spaghetti",
+    "price": 11.30,
+    "description": "Al dente spaghetti tossed in rich marinara sauce with garlic and basil.",
+    "image": "picture/spaghetti.png"
+  },
+  {
+    "id": 7,
+    "name": "Lasagna",
+    "price": 18.00,
+    "description": "Layered pasta sheets with beef ragu, béchamel, and parmesan cheese.",
+    "image": "picture/lasagna.png"
+  },
+  {
+    "id": 8,
+    "name": "Spring Roll",
+    "price": 9.99,
+    "description": "Crispy vegetable spring rolls served with sweet chili dipping sauce.",
+    "image": "picture/spring-roll.png"
+  }
+]
