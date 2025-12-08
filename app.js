@@ -342,6 +342,124 @@ const loadMenu = () => {
 
 loadMenu();
 
+// LAZY LOADING ANIMATIONS --
 
+const observerOptions = {
+  threshold: 0.1,
+  rootMargin: '0px 0px -50px 0px'
+};
+
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+      // Stop observing once visible for better performance
+      observer.unobserve(entry.target);
+    }
+  });
+}, observerOptions);
+
+// Function to observe elements for lazy loading
+function initLazyLoad() {
+  // Observe service cards
+  document.querySelectorAll('.service-cards').forEach(card => {
+    card.classList.add('lazy-load');
+    observer.observe(card);
+  });
+
+  // Observe menu items
+  document.querySelectorAll('.order-menu').forEach(item => {
+    item.classList.add('lazy-load');
+    observer.observe(item);
+  });
+
+ 
+  document.querySelectorAll('.slide-card').forEach(slide => {
+    slide.classList.add('lazy-load');
+    observer.observe(slide);
+  });
+
+  // Observe footer boxes
+  document.querySelectorAll('.footer-box').forEach(box => {
+    box.classList.add('lazy-load');
+    observer.observe(box);
+  });
+
+  // Observe app section
+  const appContainer = document.querySelector('.app-container');
+  if (appContainer) {
+    appContainer.classList.add('lazy-load');
+    observer.observe(appContainer);
+  }
+
+  // Observe subscribe section
+  const subscribeWrapper = document.querySelector('.subscribe-wrapper');
+  if (subscribeWrapper) {
+    subscribeWrapper.classList.add('lazy-load');
+    observer.observe(subscribeWrapper);
+  }
+}
+
+// Initialize lazy loading after DOM is ready
+document.addEventListener('DOMContentLoaded', () => {
+  initLazyLoad();
+});
+
+
+const originalRenderMenu = renderMenu;
+renderMenu = function() {
+  originalRenderMenu();
+
+  setTimeout(() => {
+    document.querySelectorAll('.order-menu').forEach(item => {
+      item.classList.add('lazy-load');
+      observer.observe(item);
+    });
+  }, 100);
+};
+
+
+// Make cart icon in hamburger menu functional
+document.addEventListener('DOMContentLoaded', () => {
+  // Get cart icon inside popup container (hamburger menu)
+  const popupCart = document.querySelector('.popup-container .cart');
+  
+  if (popupCart) {
+    popupCart.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      
+      // Close hamburger menu first
+      navList.classList.remove('active');
+      
+      // Open cart panel after a short delay to ensure smooth transition
+      setTimeout(() => {
+        openCart();
+      }, 300);
+    });
+  }
+});
+
+// ============ PERFORMANCE OPTIMIZATIONS ============
+// Debounce scroll events for better performance
+let scrollTimeout;
+window.addEventListener('scroll', () => {
+  if (scrollTimeout) {
+    window.cancelAnimationFrame(scrollTimeout);
+  }
+  scrollTimeout = window.requestAnimationFrame(() => {
+    // Scroll handling here if needed
+  });
+}, { passive: true });
+
+// Optimize images with lazy loading attribute
+document.addEventListener('DOMContentLoaded', () => {
+  const images = document.querySelectorAll('img');
+  images.forEach(img => {
+    if (!img.hasAttribute('loading')) {
+      img.setAttribute('loading', 'lazy');
+    }
+  });
+});
 
 
